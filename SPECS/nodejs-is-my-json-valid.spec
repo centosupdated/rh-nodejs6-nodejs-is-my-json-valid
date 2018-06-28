@@ -8,7 +8,7 @@
 
 Name:           %{?scl_prefix}nodejs-%{module_name}
 Version:        2.13.1
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        A JSONSchema validator that uses code generation to be extremely fast
 
 License:        MIT
@@ -53,6 +53,9 @@ tape test/*.js
 %{nodejs_sitelib}/%{module_name}
 
 %changelog
+* Mon May 28 2018 Zuzana Svetlikova <zsvetlik@redhat.com> - 2.13.1-3
+- Resolves: RHBZ#1543198, rebuild for multiarch
+
 * Wed Sep 14 2016 Zuzana Svetlikova <zsvetlik@redhat.com> - 2.13.1-2
 - Built for RHSCL
 
